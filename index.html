@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="TR Series - Discover and download quality Urdu SRT subtitles for web series.">
+<title>TR Series | Urdu Subtitles</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#080808;color:#fff;font-family:Arial,sans-serif}
+header{
+display:flex;justify-content:space-between;align-items:center;
+padding:20px 6%;background:#101010;border-bottom:1px solid #222
+}
+.logo{font-size:25px;font-weight:bold;color:#e50914}
+.logo span{color:white}
+nav a{color:#ccc;text-decoration:none;margin-left:18px;font-size:14px}
+.hero{padding:65px 6%;background:linear-gradient(90deg,#171717,#080808)}
+.hero h1{font-size:36px;margin-bottom:15px}
+.hero h1 span{color:#e50914}
+.hero p{color:#aaa;line-height:1.7;max-width:520px}
+.search{margin-top:25px;display:flex;max-width:500px}
+.search input{
+flex:1;min-width:0;padding:14px;background:#222;
+border:1px solid #444;color:white;border-radius:5px 0 0 5px
+}
+.search button{
+background:#e50914;color:white;border:0;padding:0 20px;
+border-radius:0 5px 5px 0;font-weight:bold
+}
+section{padding:35px 6%}
+.section-title{
+font-size:22px;border-left:4px solid #e50914;
+padding-left:12px;margin-bottom:22px
+}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px}
+.card{background:#171717;border:1px solid #292929;border-radius:8px;overflow:hidden}
+.poster{
+height:180px;background:linear-gradient(145deg,#292929,#111);
+display:flex;align-items:center;justify-content:center;
+color:#e50914;font-size:32px;font-weight:bold
+}
+.card-info{padding:13px}
+.card h3{font-size:15px;margin-bottom:8px}
+.card p{font-size:12px;color:#999}
+.status{display:inline-block;margin-top:10px;color:#aaa;font-size:11px}
+.empty{color:#999;background:#151515;padding:25px;border-radius:8px;line-height:1.7}
+footer{
+text-align:center;padding:30px 15px;border-top:1px solid #222;
+color:#777;font-size:13px;line-height:2
+}
+footer strong{color:#e50914}
+@media(max-width:600px){
+header{padding:17px 5%}
+nav a{margin-left:10px;font-size:12px}
+.hero{padding:48px 5%}
+.hero h1{font-size:29px}
+section{padding:28px 5%}
+.poster{height:155px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">TR <span>SERIES</span></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#series">Series</a>
+<a href="#latest">Latest</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h1>Web Series.<br><span>Urdu Subtitles.</span></h1>
+<p>
+Welcome to TR Series — your destination for quality Urdu SRT subtitles
+for web series from around the world. Find and download subtitles for free.
+</p>
+<div class="search">
+<input id="searchInput" type="search" placeholder="Search your favourite series...">
+<button onclick="searchSeries()">Search</button>
+</div>
+</div>
+
+<section id="series">
+<h2 class="section-title">Featured Series</h2>
+<div class="cards">
+<div class="card">
+<div class="poster">TR</div>
+<div class="card-info">
+<h3>Coming Soon</h3>
+<p>Web Series</p>
+<span class="status">Subtitles coming soon</span>
+</div>
+</div>
+<div class="card">
+<div class="poster">TR</div>
+<div class="card-info">
+<h3>Coming Soon</h3>
+<p>Web Series</p>
+<span class="status">Subtitles coming soon</span>
+</div>
+</div>
+<div class="card">
+<div class="poster">TR</div>
+<div class="card-info">
+<h3>Coming Soon</h3>
+<p>Web Series</p>
+<span class="status">Subtitles coming soon</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="latest">
+<h2 class="section-title">Latest Urdu Subtitles</h2>
+<div class="empty">
+New Urdu SRT subtitles will be published here.
+Stay tuned for the latest uploads!
+</div>
+</section>
+
+<footer>
+<strong>TR SERIES</strong><br>
+Quality Urdu Subtitles for Web Series.<br>
+© 2026 TR Series. All Rights Reserved.
+</footer>
+
+<script>
+function searchSeries(){
+const query=document.getElementById("searchInput").value.toLowerCase().trim();
+document.querySelectorAll(".card").forEach(card=>{
+card.style.display=card.innerText.toLowerCase().includes(query)?"":"none";
+});
+}
+</script>
+
+</body>
+</html>
